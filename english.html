@@ -2,87 +2,56 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>m o r s o r . d k</title>
-
-  <!-- CSS based on Twitter Bootstrap and local overrides -->
-  <link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css" media="screen" />
-  <link rel="stylesheet" type="text/css" href="css/bootstrap-override.css" media="screen" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>morsor.dk</title>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="span12">
-        <div id="banner">m o r s o r . d k</div>
-        <div class="row">
-          <div class="col-sm-9">
-            <div id="mainPanel">
-              <img src="img/morsor.jpg" class="portrait" alt="" />
-              <div>
-                Freelance systems developer<br />
-                <br />
-                Professional IT experience since 1997<br />
-                <br />
-                Independent contractor since June 2001<br />
-                <br />
-                Experience with software development as well as freelance consulting.<br />
-                <br>
-                Primary focus: Enterprise Java based on the Spring Framework<br />
-                <br />
-                Technologies: Java/JEE, Spring Framework, Spring Boot, REST, XML/XSLT/XSD<br />
-                <br />
-                Tools: IntelliJ, Gradle, Git(hub), Jenkins, Angular, Maven<br />
-                <br />
-                Certified Spring Professional and various Java and XML<br />
-              </div>
-              <br>
-              <div>
-                Currently at <a href="https://norlys.dk">Norlys</a> (energy and telecom) for the remainder of 2026
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3">
-            <div id="rightPanel">
-              <a class="languageLink" href="danish.html"><img class="languageIcon" src="img/danish.gif" alt="" /></a>
-              <div>
-                <b>Info</b><br />
-                <br />
+  <div class="page">
+    <header class="site-header">
+      <h1 class="banner">morsor.dk</h1>
+      <nav class="language" aria-label="Language"><a href="danish.html" lang="da" hreflang="da" aria-label="Dansk">DA</a> · <span aria-current="page">EN</span></nav>
+    </header>
 
-                morsor.dk aps<br />
-                Att: Morten Sorensen<br />
-                Elbagade 22A, 4th<br />
-                DK-2300 Copenhagen S<br />
-                Denmark<br />
-                <br />
-
-                email: <a href="mailto:info@morsor.dk">info@morsor.dk</a><br />
-                phone: +45 2225 6945<br />
-                <br />
-
-                Download CV in <a href="download/cv-morten-sorensen-english.pdf">PDF</a><br />
-                <br />
-
-                VAT#: DK 30694384<br />
-                <br />
-
-                Bank: Sydbank<br />
-                SWIFT/BIC: SYBKDKD22
-                <br />
-                IBAN: DK2296950001263404<br />
-                <br />
-
-                <br />
-              </div>
-              <a href="https://www.linkedin.com/in/morsor" ><img src="img/linkedin.gif" width="160" height="25" alt=""></a>
-            </div>
-          </div>
+    <div class="layout">
+      <main class="profile">
+        <img src="img/morsor.jpg" class="portrait" width="144" height="144" alt="Morten Sorensen">
+        <div class="profile-text">
+          <p class="lead">Freelance systems developer</p>
+          <p>Professional IT experience since 1997</p>
+          <p>Independent contractor since June 2001</p>
+          <p>Experience with software development as well as freelance consulting.</p>
+          <p><strong>Primary focus:</strong> Enterprise Java based on the Spring Framework</p>
+          <p><strong>Technologies:</strong> Java/JEE, Spring Framework, Spring Boot, REST, XML/XSLT/XSD</p>
+          <p><strong>Tools:</strong> IntelliJ, Gradle, Git(hub), Jenkins, Angular, Maven</p>
+          <p>Certified Spring Professional and various Java and XML</p>
+          <p class="current">Currently at <a href="https://norlys.dk">Norlys</a> (energy and telecom) for the remainder of 2026</p>
         </div>
-        <div id="footer">&copy; 2001-2026 morsor.dk</div>
-      </div>
+      </main>
+
+      <aside class="info">
+        <h2>Info</h2>
+        <address>
+          <p>morsor.dk aps<br>
+            Att: Morten Sorensen<br>
+            Elbagade 22A, 4th<br>
+            DK-2300 Copenhagen S<br>
+            Denmark</p>
+          <p>email: <a href="mailto:info@morsor.dk">info@morsor.dk</a><br>
+            phone: <a href="tel:+4522256945">+45 2225 6945</a></p>
+        </address>
+        <p>Download CV in <a href="download/cv-morten-sorensen-english.pdf">PDF</a></p>
+        <p>VAT#: DK 30694384</p>
+        <p>Bank: Sydbank<br>
+          SWIFT/BIC: SYBKDKD22<br>
+          IBAN: DK2296950001263404</p>
+        <p class="linkedin"><a href="https://www.linkedin.com/in/morsor"><img src="img/linkedin.gif" width="160" height="25" alt="LinkedIn"></a></p>
+      </aside>
     </div>
+
+    <footer class="site-footer">&copy; 2001-2026 morsor.dk</footer>
   </div>
 </body>
 
