@@ -92,19 +92,6 @@ a:focus-visible {
     gap: 3rem;
 }
 
-.profile {
-    display: grid;
-    gap: 1.5rem;
-    align-items: start;
-}
-
-.portrait {
-    width: 7rem;
-    height: 7rem;
-    border-radius: 6px;
-    object-fit: cover;
-}
-
 .profile-text {
     max-width: 38rem;
 }
@@ -158,17 +145,6 @@ a:focus-visible {
     border-top: 1px solid var(--rule);
     color: var(--muted);
     font-size: 0.875rem;
-}
-
-@media (min-width: 36rem) {
-    .profile {
-        grid-template-columns: 9rem minmax(0, 1fr);
-        gap: 2rem;
-    }
-    .portrait {
-        width: 9rem;
-        height: 9rem;
-    }
 }
 
 @media (min-width: 52rem) {
