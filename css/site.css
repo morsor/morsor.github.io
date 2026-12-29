@@ -1,0 +1,185 @@
+/* morsor.dk — single shared stylesheet. No framework, no web fonts. */
+
+:root {
+    --accent: #990033;
+    --text: #1a1a1a;
+    --muted: #5c5c5c;
+    --bg: #fbfaf8;
+    --panel: #f2efeb;
+    --rule: #ddd8d2;
+}
+
+/* Minimal reset */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, h1, h2, p, address { margin: 0; }
+img { display: block; max-width: 100%; }
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+/* Links and focus */
+a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: rgba(153, 0, 51, 0.35);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
+a:hover {
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+}
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+/* Page frame */
+.page {
+    max-width: 68rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 1.5rem;
+}
+
+.site-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1.25rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 2px solid var(--accent);
+}
+
+.banner {
+    color: var(--accent);
+    font-size: clamp(1.75rem, 1.2rem + 2.5vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.3em;
+}
+
+/* Language switch: current language in accent, the other one a link */
+.language {
+    color: #a59d94;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+.language span[aria-current] {
+    color: var(--accent);
+}
+.language a {
+    color: var(--muted);
+    padding: 0.25rem;
+    margin: -0.25rem;
+}
+.language a:hover {
+    color: var(--accent);
+}
+
+/* Main + aside */
+.layout {
+    display: grid;
+    gap: 3rem;
+}
+
+.profile {
+    display: grid;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.portrait {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.profile-text {
+    max-width: 38rem;
+}
+.profile-text p + p {
+    margin-top: 0.9rem;
+}
+.profile-text .lead {
+    font-size: 1.375rem;
+    line-height: 1.35;
+    font-weight: 600;
+}
+.profile-text strong {
+    font-weight: 600;
+}
+.profile-text .current {
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+}
+
+.info {
+    background: var(--panel);
+    border-radius: 6px;
+    padding: 1.5rem;
+    font-size: 0.9375rem;
+    align-self: start;
+}
+.info h2 {
+    color: var(--accent);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+.info address {
+    font-style: normal;
+}
+.info p + p,
+.info address + p,
+.info address p + p {
+    margin-top: 1rem;
+}
+.info .linkedin {
+    margin-top: 1.5rem;
+}
+
+.site-footer {
+    margin-top: 4rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+
+@media (min-width: 36rem) {
+    .profile {
+        grid-template-columns: 9rem minmax(0, 1fr);
+        gap: 2rem;
+    }
+    .portrait {
+        width: 9rem;
+        height: 9rem;
+    }
+}
+
+@media (min-width: 52rem) {
+    .page {
+        padding: 4.5rem 2.5rem 2.5rem;
+    }
+    .site-header {
+        margin-bottom: 3.5rem;
+    }
+    .layout {
+        grid-template-columns: minmax(0, 1fr) 17rem;
+        gap: 4rem;
+    }
+}
